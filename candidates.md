@@ -60,7 +60,7 @@ Answer: All survivors checked clean.
 
 ### Round 3 (frontier empty)
 
-Final tree: **EINVAL + plastic wrap sticking to itself, bowl still uncovered**; voice deadpan; punch **"naked on the counter"** (revised from "uncovered"); 14 words.
+Final tree: **EINVAL + plastic wrap sticking to itself, bowl still uncovered**; voice deadpan; punch **"naked on the counter"** (revised from "uncovered"); 13 words.
 
 ---
 
@@ -114,7 +114,7 @@ Final tree: **EINVAL + plastic wrap sticking to itself, bowl still uncovered**; 
 | # | Line | W | Ch | B | Problem | Code meaning | Punch | C1 | C2 | C3 | C4 | C5 |
 |---|------|---|----|---|---------|--------------|-------|----|----|----|----|-----|
 | 9 | 416 Range... lukewarm was deprecated years ago. | 16 | 97 | 97 | shower hunt | 416 no satisfiable range | deprecated years ago | 5 | 5 | 5 | 4 | 5 |
-| 11 | EINVAL: Plastic wrap bonded... naked on the counter. | 14 | 84 | 84 | wrap sticks to self | EINVAL invalid arg | naked on the counter | 5 | 5 | 5 | 5 | 5 |
+| 11 | EINVAL: Plastic wrap bonded... naked on the counter. | 13 | 77 | 77 | wrap sticks to self | EINVAL invalid arg | naked on the counter | 5 | 5 | 5 | 5 | 5 |
 | 13 | ETIMEDOUT: Courier marked missed... holding silence still. | 15 | 95 | 95 | missed delivery at home | ETIMEDOUT gave up wait | holding silence still | 5 | 5 | 5 | 4 | 5 |
 | 15 | ENODATA: Dryer returned one sock... since Tuesday. | 14 | 88 | 88 | lost sock | ENODATA empty | offline since Tuesday | 5 | 4 | 5 | 4 | 5 |
 | 17 | EACCES: Permission denied opening pickle jar... | 13 | 82 | 82 | pickle jar | EACCES permission | dish towel and brute force | 5 | 4 | 4 | 4 | 5 |
@@ -173,6 +173,6 @@ Pairwise #9 vs #13: #9 wins C3 for code-problem lock.
 EINVAL: Plastic wrap bonded to itself; the bowl remains naked on the counter.
 ```
 
-**Verified counts:** words 14 | chars 73 | bytes 73 | ASCII yes | one sentence | halal yes.
+**Verified counts:** words 13 | chars 77 | bytes 77 | ASCII yes | one sentence | halal yes.
 
 (Writing-for-agents prune: dropped "instantly", dropped "invalidly attached", dropped "your"; every word earns a beat: bonded/ itself/ bowl/ naked/ counter.)
