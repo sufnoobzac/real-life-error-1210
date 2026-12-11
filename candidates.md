@@ -92,3 +92,7 @@ Keys is the line the other seven lose to on the first real difference.
 Ship 7: `423 Locked: You can see the keys and cannot reach them.`
 
 11 words. The code is the lock. The last two words are the miss. Nothing in it is scenery.
+
+## Revision
+
+`and` became `but`, so the short reach is the turn rather than a second fact. `the keys` became `your keys`, so the lockout is the set you need. The code, the see/cannot pair, and the last two words stayed.

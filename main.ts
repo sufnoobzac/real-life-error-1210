@@ -6,6 +6,6 @@ if (!outputDir) {
   throw new Error("MAKEFUN_OUTPUT_DIR is required");
 }
 
-const message = "423 Locked: You can see the keys and cannot reach them.";
+const message = "423 Locked: You can see your keys but cannot reach them.";
 
 fs.writeFileSync(path.join(outputDir, "entry.txt"), message, "utf8");
