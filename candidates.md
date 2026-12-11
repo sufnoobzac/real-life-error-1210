@@ -176,3 +176,112 @@ EINVAL: Plastic wrap bonded to itself; the bowl remains naked on the counter.
 **Verified counts:** words 13 | chars 77 | bytes 77 | ASCII yes | one sentence | halal yes.
 
 (Writing-for-agents prune: dropped "instantly", dropped "invalidly attached", dropped "your"; every word earns a beat: bonded/ itself/ bowl/ naked/ counter.)
+
+---
+
+## Reviewer pass 1
+
+Round 1 shipped the EINVAL cling-film line and placed 1520 of 2962. Inferred gap: EINVAL means "invalid argument", not "film stuck to itself", so criterion 3 only half-lands, and "naked" bowl needs a beat, so criterion 2 is slow. New drafts avoid that image. Each line is one sentence, at most 25 words and 140 characters, ASCII, halal.
+
+### Grill (design tree, this pass)
+
+**Q1 - What must the code do that EINVAL did not?**
+
+The readable token should mean the failure, so a comedy editor does not translate it. Recommended: HTTP phrases whose English is the joke (`416 Range Not Satisfiable`, `409 Conflict`, `401 Unauthorized`, `423 Locked`) or an errno whose spelling is the joke (`ETIMEDOUT`). Challenge: a funny scene with a cryptic code (`EAGAIN`, `EINTR`, `ENOTCONN`) repeats the round-1 miss. Those stay in the pool and lose on criterion 3.
+
+**Q2 - Which problem is recognised with no glossary?**
+
+Recommended: the shower that is only scalding or arctic. Everyone has stood in it. Challenge: the walk-signal timeout is a sharper scene but not universal; the self-checkout line quotes a machine people already laugh at, then adds a gloss. Shower needs no gloss.
+
+**Q3 - Where is the laugh?**
+
+Last words name the two bad temperatures. No metaphor, no "you", no address to the judge.
+
+**Q4 - What filler dies?**
+
+"The" before "Shower" does no work. "Deprecated", "lava", and "hostage angle" explain a joke the nouns already told.
+
+### 24 new lines
+
+| # | Line | W | Ch |
+|---|------|---|----|
+| R1 | 416 Range Not Satisfiable: Shower has no temperature between scalding and arctic. | 12 | 81 |
+| R2 | EAGAIN: Wash complete; clothes came out wetter than they went in. | 11 | 65 |
+| R3 | 409 Conflict: Unexpected item in the bagging area is the item you just scanned. | 14 | 79 |
+| R4 | ENOTCONN: The cable charges the phone only while a thumb holds one angle. | 13 | 73 |
+| R5 | EINTR: Dying smoke alarm chirped from the ceiling you cannot reach at 3am. | 13 | 74 |
+| R6 | ETIMEDOUT: Walk signal expired with you still in the intersection. | 10 | 66 |
+| R7 | ETIMEDOUT: Toast waited while you checked one thing and is now charcoal. | 12 | 72 |
+| R8 | ENODATA: The milk carton was empty and went back in the fridge anyway. | 13 | 70 |
+| R9 | ENOSPC: The suitcase will not zip because the shoes went in last. | 12 | 65 |
+| R10 | EDEADLK: Jacket zipper seized halfway and the bus is already at the stop. | 13 | 73 |
+| R11 | ETIMEDOUT: Fingernail never found the start of the cling film roll. | 11 | 67 |
+| R12 | 401 Unauthorized: Child-proof cap opened for the child and not the adult. | 12 | 73 |
+| R13 | EAGAIN: Ketchup stayed put for eleven hits and then drowned the plate. | 12 | 70 |
+| R14 | 423 Locked: Keys are on the counter and you are on the step. | 13 | 60 |
+| R15 | 409 Conflict: Two meetings booked one person at the same hour. | 11 | 62 |
+| R16 | 503 Service Unavailable: The kettle is empty and the meeting has already started. | 13 | 81 |
+| R17 | ENOSPC: The fridge door will not shut on the one leftover container. | 12 | 68 |
+| R18 | ETIMEDOUT: The umbrella stayed in the hall on the only morning it rained. | 13 | 73 |
+| R19 | EINTR: The microwave finished beeping and then beeped until someone stood up. | 12 | 77 |
+| R20 | 410 Gone: The leftovers hidden in the back are no longer in the back. | 14 | 69 |
+| R21 | 409 Conflict: The remote opened settings instead of the show already playing. | 12 | 77 |
+| R22 | SQLSTATE 02000: The scissors were in none of the drawers they live in. | 13 | 70 |
+| R23 | 409 Conflict: Fresh sheets and a wet towel now occupy the same bed. | 13 | 67 |
+| R24 | ETIMEDOUT: You held the door for a stranger still crossing the car park. | 13 | 72 |
+
+Counts are `split()` words and UTF-8 bytes (ASCII, so chars match). R14 is keys, a crowded topic, kept only as a draft. R11 is the cling-film edge, not the bowl.
+
+### Cut to the best 8
+
+Advance: R1, R2, R3, R4, R5, R6, R12, R23.
+
+Out: R7 toast (the toast finished; it did not time out). R8, R9, R10, R13, R17, R19, R22 (code is real but the token does not say the joke). R11 still needs a beat. R14 keys are a crowded subject. R15 and R16 are office-only. R18's timeout is a stretch. R20 repeats itself. R21's conflict is mild. R24 is a scene you have to cast.
+
+### Pairwise (judge order)
+
+Current line, called C0: `EINVAL: Plastic wrap bonded to itself; the bowl remains naked on the counter.`
+
+| Pair | First real gap | Winner | Why |
+|------|----------------|--------|-----|
+| R1 vs C0 | C2, then C3 by more | R1, margin 4 | "Scalding and arctic" is the shower on sight. "Naked" bowl takes a beat. 416 means the range cannot be satisfied; EINVAL does not mean cling film. |
+| R6 vs C0 | C2 and C3 | R6, margin 3 | "Still in the intersection" is one picture, and ETIMEDOUT is the walk timer. Still loses to R1 later. |
+| R1 vs R6 | C2 | R1, margin 1 | Both codes fit. A shower is everyone's morning; a walk signal is a city scene. First gap is recognition. |
+| R1 vs R3 | C2 | R1, margin 2 | The bagging-area line quotes a known machine, then explains it. The shower line is the complaint. |
+| R1 vs R2 | C3, outweighs a C2 hair | R1, margin 3 | Wetter clothes are a sharp picture, but EAGAIN does not mean "came out wet". Same miss as EINVAL. |
+| R1 vs R5 | C3, outweighs a C2 hair | R1, margin 3 | The 3am chirp is visceral. EINTR does not say chirp, ceiling, or 3am. |
+| R1 vs R4 | C3 | R1, margin 3 | The hostage-angle cable is instant. ENOTCONN does not say "one angle". |
+| R1 vs R12 | C3, and C5 | R1, margin 2 | 401 fits a locked cap, but the laugh is adult versus child, a group poke. The shower pokes at the plumbing. |
+| R1 vs R23 | C2 | R1, margin 2 | Wet towel on sheets is clear and 409 fits. The temperature war is the faster, broader recognition. |
+| R6 vs R3 | C3 | R6, margin 1 | Timeout equals the signal. 409 Conflict is only "the machine disagrees". |
+| R2 vs R5 | C2 | R5, margin 1 | Both codes are cryptic. The chirp at 3am is the more instant picture, so it leads the errno cluster and still loses to R1. |
+
+### Grill on the finalists (problem, code, laugh), then prune
+
+| Line | Problem | Code means | Laugh | Prune |
+|------|---------|------------|-------|-------|
+| R1 | Shower dial has no middle | 416: requested range cannot be satisfied | scalding and arctic | Cut "The". Cut "lukewarm was deprecated". |
+| R6 | Light changes while you are crossing | ETIMEDOUT: the timer expired | still in the intersection | Already tight. Narrower life than a shower. |
+| R3 | Self-checkout flags your own item | 409: state conflicts | you just scanned | The quote is long; the twist is a footnote. |
+| R2 | Washer finishes wet | EAGAIN: try again | wetter than they went in | Code does not carry "wet". |
+| R5 | Smoke alarm at 3am | EINTR: call interrupted | cannot reach at 3am | Code is a cipher. |
+| R4 | Cable works at one bend | ENOTCONN: not connected | one angle | Code is a cipher. |
+| R12 | Child-proof cap | 401: not authorized | not the adult | Laugh lands on a group. |
+| R23 | Damp towel on the bed | 409: two claims, one resource | same bed | Quieter than the shower. |
+
+### Improvement log (this pass)
+
+| id | hypothesis | change | verdict | keep? |
+|----|------------|--------|---------|-------|
+| P1 | English status instead of EINVAL | ship R1 | beats C0 on C2 and C3 | keep |
+| P2 | drop leading "The" | `The shower` to `Shower` | tighter, punch unmoved | keep |
+| P3 | "ice" for "arctic" | plainer last word | "arctic" is the funnier late word | revert |
+| P4 | swap in R6 | more cinematic | loses C2 universality | revert |
+
+### Line after this pass
+
+```
+416 Range Not Satisfiable: Shower has no temperature between scalding and arctic.
+```
+
+Words 12, chars 81, bytes 81. One sentence. Halal: no gambling, alcohol, pork, vulgarity, or religion. Pokes at the shower, not a person.
