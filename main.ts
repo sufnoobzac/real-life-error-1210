@@ -1,9 +1,11 @@
-import fs from "node:fs";
-import path from "node:path";
+const fs = require("fs");
+const path = require("path");
 
-// Deterministic: fixed string only; grader runs the entrypoint twice.
-const ENTRY_LINE =
-  "416 Range Not Satisfiable: Shower has no temperature between scalding and arctic.";
-const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-fs.mkdirSync(outputDir, { recursive: true });
-fs.writeFileSync(path.join(outputDir, "entry.txt"), ENTRY_LINE, { encoding: "utf8" });
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR;
+if (!outputDir) {
+  throw new Error("MAKEFUN_OUTPUT_DIR is required");
+}
+
+const message = "423 Locked: You can see the keys and cannot reach them.";
+
+fs.writeFileSync(path.join(outputDir, "entry.txt"), message, "utf8");
